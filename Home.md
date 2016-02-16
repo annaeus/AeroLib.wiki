@@ -21,5 +21,5 @@ really be depended upon.
 ### patch-*
 Patch branches created from master meant to be share and integrated into the upstream.
 
-### working-*
-Branches I use to run the library from.
+### working
+Branch I use to run the library from.
